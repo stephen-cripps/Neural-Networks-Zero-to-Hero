@@ -7,7 +7,7 @@
             "request": "launch",
             "program": "${workspaceFolder}/makemore.py",
             "console": "integratedTerminal",
-            "python": "${workspaceFolder}/makemore/Scripts/python.exe"
+            "python": "${workspaceFolder}/.venv-py310/Scripts/python.exe"
         },
         {
             "name": "Python: makemore_nn.py",
@@ -15,7 +15,7 @@
             "request": "launch",
             "program": "${workspaceFolder}/makemore_nn.py",
             "console": "integratedTerminal",
-            "python": "${workspaceFolder}/makemore/Scripts/python.exe"
+            "python": "${workspaceFolder}/.venv-py310/Scripts/python.exe"
         }
     ]
 }
