@@ -26,7 +26,7 @@ o.backward()
 # dot = draw_dot(o)
 # dot.view(directory="output")
 
-### ---- Second part - Neurons -------
+### ---- Second part - MLP -------
 
 xs=[
   [2.0, 3.0, -1.0],
