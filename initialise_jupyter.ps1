@@ -1,4 +1,4 @@
-param($ProjectName)
+$projectName = Split-Path -Path (Get-Location) -Leaf
 
 py install 3.10
 py -3.10 -m venv $ProjectName
@@ -9,8 +9,7 @@ $python = ".\$ProjectName\Scripts\python.exe"
 
 $notebook = @{
     cells = @(
-        @{ cell_type = "markdown"; metadata = @{}; source = @("# $ProjectName") },
-        @{ cell_type = "code"; execution_count = $null; metadata = @{}; outputs = @(); source = @("import torch", "torch.__version__") }
+        @{ cell_type = "code"; execution_count = $null; metadata = @{}; outputs = @(); source = @("import torch", "import torch.nn.functional as F", "import matplotlib.pyplot as plt", "%matplotlib inline" ) }
     )
     metadata = @{ kernelspec = @{ display_name = $ProjectName; language = "python"; name = $ProjectName } }
     nbformat = 4

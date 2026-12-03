@@ -2,7 +2,7 @@
 
 import torch
 
-words = open('names.txt', 'r').read().splitlines()
+words = open('../names.txt', 'r').read().splitlines()
 
 N = torch.zeros((27, 27), dtype=torch.int32)
 
